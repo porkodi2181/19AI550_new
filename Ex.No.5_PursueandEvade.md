@@ -1,6 +1,6 @@
 # Ex.No: 5  Implementation of Steering behaviour-Pursue and Evade in Unity
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 02-11-2026                                                                           
+### REGISTER NUMBER : 212224240114
 ### AIM: 
 To write a program to simulate the process of Pursue and Evade behavior in Unity using NavigationMeshAgent. 
 ### Algorithm:
@@ -30,6 +30,10 @@ To write a program to simulate the process of Pursue and Evade behavior in Unity
     Evader: Set Speed = 6.
 5. Write a script for  Player_movement behavior and save it
 
+```
+
+### Program:
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -104,9 +108,11 @@ public class Pursuer: MonoBehaviour
    Drag & Drop the Target from the Hierarchy into the "Target" field in the script component ( For pursuer and Evader).
 12. Run the game 
 13. Stop the program
-    
 ```
 ### Output:
+
+<img width="1360" height="713" alt="image" src="https://github.com/user-attachments/assets/26430c17-1c0e-49c3-864f-8df7c33b50c7" />
+
 
 
 
